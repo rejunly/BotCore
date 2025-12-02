@@ -1,0 +1,482 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>BotCore</class>
+ <widget class="QMainWindow" name="BotCore">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1280</width>
+    <height>718</height>
+   </rect>
+  </property>
+  <property name="font">
+   <font>
+    <family>Montserrat</family>
+    <pointsize>10</pointsize>
+    <weight>75</weight>
+    <bold>true</bold>
+   </font>
+  </property>
+  <property name="mouseTracking">
+   <bool>false</bool>
+  </property>
+  <property name="tabletTracking">
+   <bool>false</bool>
+  </property>
+  <property name="windowTitle">
+   <string>BotCore</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <property name="enabled">
+    <bool>true</bool>
+   </property>
+   <widget class="QWidget" name="widget" native="true">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>1280</width>
+      <height>720</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: rgb(16, 0, 43);</string>
+    </property>
+    <widget class="QLabel" name="label_2">
+     <property name="geometry">
+      <rect>
+       <x>560</x>
+       <y>40</y>
+       <width>161</width>
+       <height>161</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap>../projeto/logo.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_3">
+     <property name="geometry">
+      <rect>
+       <x>460</x>
+       <y>310</y>
+       <width>361</width>
+       <height>74</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Poppins Black</family>
+       <pointsize>25</pointsize>
+       <weight>10</weight>
+       <italic>false</italic>
+       <bold>false</bold>
+      </font>
+     </property>
+     <property name="autoFillBackground">
+      <bool>false</bool>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {
+    background: #FFFFFF;
+    border: 5px solid #FFFFFF;
+    border-radius: 25px;
+    color: #10002B;
+	font: 87 25pt &quot;Poppins Black&quot;;
+    min-height: 40px;
+    padding: 12px 14px;
+    text-align: center;
+}
+
+QPushButton:hover {
+    background-color: transparent;
+    color: #FFFFFF;
+}
+
+QPushButton:pressed {
+    background-color: transparent;
+    color: #FFFFFF;
+    opacity: 0.5;
+}
+</string>
+     </property>
+     <property name="text">
+      <string>AVALIAÇÃO</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_4">
+     <property name="geometry">
+      <rect>
+       <x>50</x>
+       <y>310</y>
+       <width>361</width>
+       <height>74</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Poppins Black</family>
+       <pointsize>25</pointsize>
+       <weight>10</weight>
+       <italic>false</italic>
+       <bold>false</bold>
+      </font>
+     </property>
+     <property name="autoFillBackground">
+      <bool>false</bool>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {
+    background: #FFFFFF;
+    border: 5px solid #FFFFFF;
+    border-radius: 25px;
+    color: #10002B;
+	font: 87 25pt &quot;Poppins Black&quot;;
+    min-height: 40px;
+    padding: 12px 14px;
+    text-align: center;
+}
+
+QPushButton:hover {
+    background-color: transparent;
+    color: #FFFFFF;
+}
+
+QPushButton:pressed {
+    background-color: transparent;
+    color: #FFFFFF;
+    opacity: 0.5;
+}
+</string>
+     </property>
+     <property name="text">
+      <string>REGISTRAR EVENTO</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_5">
+     <property name="geometry">
+      <rect>
+       <x>870</x>
+       <y>310</y>
+       <width>361</width>
+       <height>74</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Poppins Black</family>
+       <pointsize>25</pointsize>
+       <weight>10</weight>
+       <italic>false</italic>
+       <bold>false</bold>
+      </font>
+     </property>
+     <property name="autoFillBackground">
+      <bool>false</bool>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {
+    background: #FFFFFF;
+    border: 5px solid #FFFFFF;
+    border-radius: 25px;
+    color: #10002B;
+	font: 87 25pt &quot;Poppins Black&quot;;
+    min-height: 40px;
+    padding: 12px 14px;
+    text-align: center;
+}
+
+QPushButton:hover {
+    background-color: transparent;
+    color: #FFFFFF;
+}
+
+QPushButton:pressed {
+    background-color: transparent;
+    color: #FFFFFF;
+    opacity: 0.5;
+}
+</string>
+     </property>
+     <property name="text">
+      <string>VER EVENTOS</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_6">
+     <property name="geometry">
+      <rect>
+       <x>50</x>
+       <y>440</y>
+       <width>361</width>
+       <height>74</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Poppins Black</family>
+       <pointsize>25</pointsize>
+       <weight>10</weight>
+       <italic>false</italic>
+       <bold>false</bold>
+      </font>
+     </property>
+     <property name="autoFillBackground">
+      <bool>false</bool>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {
+    background: #FFFFFF;
+    border: 5px solid #FFFFFF;
+    border-radius: 25px;
+    color: #10002B;
+	font: 87 25pt &quot;Poppins Black&quot;;
+    min-height: 40px;
+    padding: 12px 14px;
+    text-align: center;
+}
+
+QPushButton:hover {
+    background-color: transparent;
+    color: #FFFFFF;
+}
+
+QPushButton:pressed {
+    background-color: transparent;
+    color: #FFFFFF;
+    opacity: 0.5;
+}
+</string>
+     </property>
+     <property name="text">
+      <string>REGISTRAR EQUIPE</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_7">
+     <property name="geometry">
+      <rect>
+       <x>460</x>
+       <y>440</y>
+       <width>361</width>
+       <height>74</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Poppins Black</family>
+       <pointsize>25</pointsize>
+       <weight>10</weight>
+       <italic>false</italic>
+       <bold>false</bold>
+      </font>
+     </property>
+     <property name="autoFillBackground">
+      <bool>false</bool>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {
+    background: #FFFFFF;
+    border: 5px solid #FFFFFF;
+    border-radius: 25px;
+    color: #10002B;
+	font: 87 25pt &quot;Poppins Black&quot;;
+    min-height: 40px;
+    padding: 12px 14px;
+    text-align: center;
+}
+
+QPushButton:hover {
+    background-color: transparent;
+    color: #FFFFFF;
+}
+
+QPushButton:pressed {
+    background-color: transparent;
+    color: #FFFFFF;
+    opacity: 0.5;
+}
+</string>
+     </property>
+     <property name="text">
+      <string>RANKING</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_8">
+     <property name="geometry">
+      <rect>
+       <x>870</x>
+       <y>440</y>
+       <width>361</width>
+       <height>74</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Poppins Black</family>
+       <pointsize>25</pointsize>
+       <weight>10</weight>
+       <italic>false</italic>
+       <bold>false</bold>
+      </font>
+     </property>
+     <property name="autoFillBackground">
+      <bool>false</bool>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {
+    background: #FFFFFF;
+    border: 5px solid #FFFFFF;
+    border-radius: 25px;
+    color: #10002B;
+	font: 87 25pt &quot;Poppins Black&quot;;
+    min-height: 40px;
+    padding: 12px 14px;
+    text-align: center;
+}
+
+QPushButton:hover {
+    background-color: transparent;
+    color: #FFFFFF;
+}
+
+QPushButton:pressed {
+    background-color: transparent;
+    color: #FFFFFF;
+    opacity: 0.5;
+}
+</string>
+     </property>
+     <property name="text">
+      <string>VER EQUIPES</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_9">
+     <property name="geometry">
+      <rect>
+       <x>270</x>
+       <y>570</y>
+       <width>331</width>
+       <height>74</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Poppins Black</family>
+       <pointsize>25</pointsize>
+       <weight>10</weight>
+       <italic>false</italic>
+       <bold>false</bold>
+      </font>
+     </property>
+     <property name="autoFillBackground">
+      <bool>false</bool>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {
+    background: #bc4749;
+    border: 5px solid #bc4749;
+    border-radius: 25px;
+    color: #FFFFFF;
+	font: 87 25pt &quot;Poppins Black&quot;;
+    min-height: 40px;
+    padding: 12px 14px;
+    text-align: center;
+}
+
+QPushButton:hover {
+    background-color: transparent;
+    color: #bc4749;
+}
+
+QPushButton:pressed {
+    background-color: transparent;
+    color: #bc4749;
+    opacity: 0.5;
+}
+</string>
+     </property>
+     <property name="text">
+      <string>SAIR</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_10">
+     <property name="geometry">
+      <rect>
+       <x>680</x>
+       <y>570</y>
+       <width>331</width>
+       <height>74</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Poppins Black</family>
+       <pointsize>25</pointsize>
+       <weight>10</weight>
+       <italic>false</italic>
+       <bold>false</bold>
+      </font>
+     </property>
+     <property name="autoFillBackground">
+      <bool>false</bool>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {
+    background: #ffca3a;
+    border: 5px solid #ffca3a;
+    border-radius: 25px;
+    color: #FFFFFF;
+	font: 87 25pt &quot;Poppins Black&quot;;
+    min-height: 40px;
+    padding: 12px 14px;
+    text-align: center;
+}
+
+QPushButton:hover {
+    background-color: transparent;
+    color: #ffca3a;
+}
+
+QPushButton:pressed {
+    background-color: transparent;
+    color: #ffca3a;
+    opacity: 0.5;
+}
+</string>
+     </property>
+     <property name="text">
+      <string>LOGOUT</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label">
+     <property name="geometry">
+      <rect>
+       <x>390</x>
+       <y>180</y>
+       <width>481</width>
+       <height>131</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #ffffff;
+font: 87 36pt &quot;Poppins Black&quot;;
+ min-height: 40px;
+padding: 12px 14px;
+text-align: center;</string>
+     </property>
+     <property name="text">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;MENU PRINCIPAL&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+    </widget>
+   </widget>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

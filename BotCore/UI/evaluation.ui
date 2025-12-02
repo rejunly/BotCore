@@ -1,0 +1,733 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>BotCore</class>
+ <widget class="QMainWindow" name="BotCore">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1280</width>
+    <height>720</height>
+   </rect>
+  </property>
+  <property name="font">
+   <font>
+    <family>Montserrat</family>
+    <pointsize>10</pointsize>
+    <weight>75</weight>
+    <bold>true</bold>
+   </font>
+  </property>
+  <property name="mouseTracking">
+   <bool>false</bool>
+  </property>
+  <property name="tabletTracking">
+   <bool>false</bool>
+  </property>
+  <property name="windowTitle">
+   <string>BotCore</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <property name="enabled">
+    <bool>true</bool>
+   </property>
+   <widget class="QWidget" name="widget" native="true">
+    <property name="enabled">
+     <bool>true</bool>
+    </property>
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>1280</width>
+      <height>720</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: rgb(16, 0, 43);</string>
+    </property>
+    <widget class="QPushButton" name="registrar">
+     <property name="geometry">
+      <rect>
+       <x>490</x>
+       <y>640</y>
+       <width>301</width>
+       <height>71</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Poppins Black</family>
+       <pointsize>25</pointsize>
+       <weight>10</weight>
+       <italic>false</italic>
+       <bold>false</bold>
+      </font>
+     </property>
+     <property name="autoFillBackground">
+      <bool>false</bool>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {
+    background: #8ac926;
+    border: 5px solid #8ac926;
+    border-radius: 25px;
+    color: #FFFFFF;
+	font: 87 25pt &quot;Poppins Black&quot;;
+    padding: 12px 14px;
+    text-align: center;
+}
+
+QPushButton:hover {
+    background-color: transparent;
+    color: #8ac926;
+}
+
+QPushButton:pressed {
+    background-color: transparent;
+    color: #8ac926;
+    opacity: 0.5;
+}
+</string>
+     </property>
+     <property name="text">
+      <string>REGISTRAR</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="cancelar">
+     <property name="geometry">
+      <rect>
+       <x>830</x>
+       <y>640</y>
+       <width>301</width>
+       <height>71</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Poppins Black</family>
+       <pointsize>25</pointsize>
+       <weight>10</weight>
+       <italic>false</italic>
+       <bold>false</bold>
+      </font>
+     </property>
+     <property name="autoFillBackground">
+      <bool>false</bool>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {
+    background: #bc4749;
+    border: 5px solid #bc4749;
+    border-radius: 25px;
+    color: #FFFFFF;
+	font: 87 25pt &quot;Poppins Black&quot;;
+    padding: 12px 14px;
+    text-align: center;
+}
+
+QPushButton:hover {
+    background-color: transparent;
+    color: #bc4749;
+}
+
+QPushButton:pressed {
+    background-color: transparent;
+    color: #bc4749;
+    opacity: 0.5;
+}
+</string>
+     </property>
+     <property name="text">
+      <string>CANCELAR</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label">
+     <property name="geometry">
+      <rect>
+       <x>330</x>
+       <y>-20</y>
+       <width>621</width>
+       <height>121</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #ffffff;
+font: 87 36pt &quot;Poppins Black&quot;;
+</string>
+     </property>
+     <property name="text">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;AVALIAÇÃO DA RODADA&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_4">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>80</y>
+       <width>1281</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #ffffff;
+font: 87 36pt &quot;Poppins Black&quot;;
+text-align: center;</string>
+     </property>
+     <property name="text">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;span style=&quot; font-size:26pt; font-style:italic;&quot;&gt;― LADRILHOS CONCLUÍDOS ―&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_5">
+     <property name="geometry">
+      <rect>
+       <x>50</x>
+       <y>150</y>
+       <width>241</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #ffffff;
+font: 87 36pt &quot;Poppins Black&quot;;
+text-align: center;</string>
+     </property>
+     <property name="text">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:26pt;&quot;&gt;1ª TENTATIVA&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_6">
+     <property name="geometry">
+      <rect>
+       <x>420</x>
+       <y>150</y>
+       <width>291</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #ffffff;
+font: 87 36pt &quot;Poppins Black&quot;;
+text-align: center;</string>
+     </property>
+     <property name="text">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:26pt;&quot;&gt;|ㅤ2ª TENTATIVA&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_7">
+     <property name="geometry">
+      <rect>
+       <x>850</x>
+       <y>150</y>
+       <width>311</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #ffffff;
+font: 87 36pt &quot;Poppins Black&quot;;
+text-align: center;</string>
+     </property>
+     <property name="text">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:26pt;&quot;&gt;|ㅤ3ª TENTATIVA&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_8">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>220</y>
+       <width>1281</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #ffffff;
+font: 87 36pt &quot;Poppins Black&quot;;
+text-align: center;</string>
+     </property>
+     <property name="text">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;span style=&quot; font-size:26pt; font-style:italic;&quot;&gt;― DESAFIOS CONCLUÍDOS ―&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_9">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>470</y>
+       <width>1281</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #ffffff;
+font: 87 36pt &quot;Poppins Black&quot;;
+text-align: center;</string>
+     </property>
+     <property name="text">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;span style=&quot; font-size:26pt; font-style:italic;&quot;&gt;― ÁREA DE RESGATE ―&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_10">
+     <property name="geometry">
+      <rect>
+       <x>50</x>
+       <y>550</y>
+       <width>521</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #ffffff;
+font: 87 36pt &quot;Poppins Black&quot;;
+text-align: center;</string>
+     </property>
+     <property name="text">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:28pt;&quot;&gt;VÍTIMAS NA ÁREA CORRETA&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_11">
+     <property name="geometry">
+      <rect>
+       <x>710</x>
+       <y>550</y>
+       <width>441</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #ffffff;
+font: 87 36pt &quot;Poppins Black&quot;;
+text-align: center;</string>
+     </property>
+     <property name="text">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:26pt;&quot;&gt;|ㅤVÍTIMAS INVERTIDAS&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_12">
+     <property name="geometry">
+      <rect>
+       <x>90</x>
+       <y>290</y>
+       <width>381</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #ffffff;
+font: 87 36pt &quot;Poppins Black&quot;;
+text-align: center;</string>
+     </property>
+     <property name="text">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:20pt;&quot;&gt;SUPERAR GAPS&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_13">
+     <property name="geometry">
+      <rect>
+       <x>90</x>
+       <y>350</y>
+       <width>381</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #ffffff;
+font: 87 36pt &quot;Poppins Black&quot;;
+text-align: center;</string>
+     </property>
+     <property name="text">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:20pt;&quot;&gt;SUPERAR INTERSEÇÃO&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_14">
+     <property name="geometry">
+      <rect>
+       <x>90</x>
+       <y>410</y>
+       <width>381</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #ffffff;
+font: 87 36pt &quot;Poppins Black&quot;;
+text-align: center;</string>
+     </property>
+     <property name="text">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:20pt;&quot;&gt;SUPERAR LOMBADAS&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_15">
+     <property name="geometry">
+      <rect>
+       <x>510</x>
+       <y>290</y>
+       <width>381</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #ffffff;
+font: 87 36pt &quot;Poppins Black&quot;;
+text-align: center;</string>
+     </property>
+     <property name="text">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:20pt;&quot;&gt;SUPERAR UMA RAMPA&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_16">
+     <property name="geometry">
+      <rect>
+       <x>510</x>
+       <y>350</y>
+       <width>381</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #ffffff;
+font: 87 36pt &quot;Poppins Black&quot;;
+text-align: center;</string>
+     </property>
+     <property name="text">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:20pt;&quot;&gt;SUPERAR GANGORRA&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_17">
+     <property name="geometry">
+      <rect>
+       <x>510</x>
+       <y>410</y>
+       <width>381</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #ffffff;
+font: 87 36pt &quot;Poppins Black&quot;;
+text-align: center;</string>
+     </property>
+     <property name="text">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:20pt;&quot;&gt;DESVIAR DE OBSTÁCULO&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+    </widget>
+    <widget class="QSpinBox" name="superar_gaps">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>290</y>
+       <width>61</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background: #FFFFFF;
+    border: 5px solid #FFFFFF;
+    border-radius: 15px;
+    color: rgb(16, 0, 43);
+	font: 87 20pt &quot;Poppins Black&quot;;
+text-align: center;</string>
+     </property>
+    </widget>
+    <widget class="QSpinBox" name="superar_inter">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>350</y>
+       <width>61</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background: #FFFFFF;
+    border: 5px solid #FFFFFF;
+    border-radius: 15px;
+    color: rgb(16, 0, 43);
+	font: 87 20pt &quot;Poppins Black&quot;;
+text-align: center;</string>
+     </property>
+    </widget>
+    <widget class="QSpinBox" name="superar_lombada">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>410</y>
+       <width>61</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background: #FFFFFF;
+    border: 5px solid #FFFFFF;
+    border-radius: 15px;
+    color: rgb(16, 0, 43);
+	font: 87 20pt &quot;Poppins Black&quot;;
+text-align: center;</string>
+     </property>
+    </widget>
+    <widget class="QSpinBox" name="superar_rampa">
+     <property name="geometry">
+      <rect>
+       <x>430</x>
+       <y>290</y>
+       <width>61</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background: #FFFFFF;
+    border: 5px solid #FFFFFF;
+    border-radius: 15px;
+    color: rgb(16, 0, 43);
+	font: 87 20pt &quot;Poppins Black&quot;;
+text-align: center;</string>
+     </property>
+    </widget>
+    <widget class="QSpinBox" name="superar_gangorra">
+     <property name="geometry">
+      <rect>
+       <x>430</x>
+       <y>350</y>
+       <width>61</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background: #FFFFFF;
+    border: 5px solid #FFFFFF;
+    border-radius: 15px;
+    color: rgb(16, 0, 43);
+	font: 87 20pt &quot;Poppins Black&quot;;
+text-align: center;</string>
+     </property>
+    </widget>
+    <widget class="QSpinBox" name="desviar">
+     <property name="geometry">
+      <rect>
+       <x>430</x>
+       <y>410</y>
+       <width>61</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background: #FFFFFF;
+    border: 5px solid #FFFFFF;
+    border-radius: 15px;
+    color: rgb(16, 0, 43);
+	font: 87 20pt &quot;Poppins Black&quot;;
+text-align: center;</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_18">
+     <property name="geometry">
+      <rect>
+       <x>970</x>
+       <y>290</y>
+       <width>381</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #ffffff;
+font: 87 36pt &quot;Poppins Black&quot;;
+text-align: center;</string>
+     </property>
+     <property name="text">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:20pt;&quot;&gt;LADRILHO FINAL&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+    </widget>
+    <widget class="QSpinBox" name="final_2">
+     <property name="geometry">
+      <rect>
+       <x>890</x>
+       <y>290</y>
+       <width>61</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background: #FFFFFF;
+    border: 5px solid #FFFFFF;
+    border-radius: 15px;
+    color: rgb(16, 0, 43);
+	font: 87 20pt &quot;Poppins Black&quot;;
+text-align: center;</string>
+     </property>
+    </widget>
+    <widget class="QSpinBox" name="desafio_surpresa">
+     <property name="geometry">
+      <rect>
+       <x>890</x>
+       <y>350</y>
+       <width>61</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background: #FFFFFF;
+    border: 5px solid #FFFFFF;
+    border-radius: 15px;
+    color: rgb(16, 0, 43);
+	font: 87 20pt &quot;Poppins Black&quot;;
+text-align: center;</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_19">
+     <property name="geometry">
+      <rect>
+       <x>970</x>
+       <y>350</y>
+       <width>381</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #ffffff;
+font: 87 36pt &quot;Poppins Black&quot;;
+text-align: center;</string>
+     </property>
+     <property name="text">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:20pt;&quot;&gt;DESAFIO SURPRESA&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+    </widget>
+    <widget class="QSpinBox" name="falha_progresso">
+     <property name="geometry">
+      <rect>
+       <x>890</x>
+       <y>410</y>
+       <width>61</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background: #FFFFFF;
+    border: 5px solid #FFFFFF;
+    border-radius: 15px;
+    color: rgb(16, 0, 43);
+	font: 87 20pt &quot;Poppins Black&quot;;
+text-align: center;</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_20">
+     <property name="geometry">
+      <rect>
+       <x>970</x>
+       <y>410</y>
+       <width>381</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #ffffff;
+font: 87 36pt &quot;Poppins Black&quot;;
+text-align: center;</string>
+     </property>
+     <property name="text">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:20pt;&quot;&gt;FALHA DE PROGRESSO&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="Nome_Da_Equipe_6">
+     <property name="geometry">
+      <rect>
+       <x>150</x>
+       <y>640</y>
+       <width>301</width>
+       <height>71</height>
+      </rect>
+     </property>
+     <property name="whatsThis">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;10&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background: rgb(16, 0, 43);
+    border: 5px solid #FFFFFF;
+    border-radius: 25px;
+    color: #FFFFFF;
+	font: 87 25pt &quot;Poppins Black&quot;;
+    padding: 12px 14px;
+    text-align: center;</string>
+     </property>
+     <property name="text">
+      <string>TEMPO: </string>
+     </property>
+    </widget>
+    <widget class="QSpinBox" name="vitima_correta">
+     <property name="geometry">
+      <rect>
+       <x>590</x>
+       <y>550</y>
+       <width>81</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background: #FFFFFF;
+    border: 5px solid #FFFFFF;
+    border-radius: 15px;
+    color: rgb(16, 0, 43);
+	font: 87 20pt &quot;Poppins Black&quot;;
+text-align: center;</string>
+     </property>
+    </widget>
+    <widget class="QSpinBox" name="vitima_invertida">
+     <property name="geometry">
+      <rect>
+       <x>1140</x>
+       <y>550</y>
+       <width>81</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background: #FFFFFF;
+    border: 5px solid #FFFFFF;
+    border-radius: 15px;
+    color: rgb(16, 0, 43);
+	font: 87 20pt &quot;Poppins Black&quot;;
+text-align: center;</string>
+     </property>
+    </widget>
+    <widget class="QSpinBox" name="tentativa_1">
+     <property name="geometry">
+      <rect>
+       <x>310</x>
+       <y>150</y>
+       <width>81</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background: #FFFFFF;
+    border: 5px solid #FFFFFF;
+    border-radius: 15px;
+    color: rgb(16, 0, 43);
+	font: 87 20pt &quot;Poppins Black&quot;;
+text-align: center;</string>
+     </property>
+    </widget>
+    <widget class="QSpinBox" name="tentativa_3">
+     <property name="geometry">
+      <rect>
+       <x>1160</x>
+       <y>150</y>
+       <width>81</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background: #FFFFFF;
+    border: 5px solid #FFFFFF;
+    border-radius: 15px;
+    color: rgb(16, 0, 43);
+	font: 87 20pt &quot;Poppins Black&quot;;
+text-align: center;</string>
+     </property>
+    </widget>
+   </widget>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
